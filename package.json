@@ -1,0 +1,18 @@
+{
+  "name": "agitator",
+  "version": "0.1.0",
+  "description": "Multi-persona hypothesis tree generator for current events. The anti-TinyTroupe.",
+  "type": "module",
+  "bin": {
+    "agitator": "./bin/agitator.js"
+  },
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": ["ai", "multi-agent", "debate", "hypothesis", "simulation", "claude", "llm"],
+  "author": "Masahito Hebiishi",
+  "license": "AGPL-3.0",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.78.0"
+  }
+}
